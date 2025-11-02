@@ -1,0 +1,80 @@
+    <!doctype html>
+<html lang="ur">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Filterable Table Example</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Tech Team</h1>
+
+    <div class="controls">
+      <input id="search" placeholder="Search name, role, city..." />
+      <select id="roleFilter">
+        <option value="">All roles</option>
+        <option value="developer">Web Developer</option>
+        <option value="designer">Graphic Designer</option>
+        <option value="manager">Manager</option>
+      </select>
+    </div>
+
+    <table id="dataTable">
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Role</th>
+          <th>City</th>
+        </tr>
+      </thead>
+      <tbody>
+           <tr>
+          <td>Maaz</td>
+          <td>Web Developer</td>
+          <td>Karachi</td>
+        </tr>
+      </tbody>
+          <tr>
+              <td>Ahmed Ali</td>
+              <td>GraphicDesigner</td>
+              <td>Islamabad</td>
+            </tr>
+            <tr>
+              <td>Imran</td>
+              <td>WebDeveloper</td>
+              <td>Hyderabad</td>
+            </tr>
+            <tr>
+          <td>Naseem</td>
+          <td>Manager</td>
+          <td>Islamabad</td>
+        </tr>
+        <tr>
+          <td>Zahid</td>
+          <td>Web Developer</td>
+          <td>Queta</td>
+        </tr>
+      </tbody>
+       <tr>
+          <td>Saad</td>
+          <td>Graphic Designer</td>
+          <td>Karachi</td>
+        </tr>
+      </tbody>   <tr>
+          <td>Anas</td>
+          <td>Web Developer</td>
+          <td>Rawalpindi</td>
+        </tr>
+      </tbody>   <tr>
+          <td>Sulaim</td>
+          <td>Graphic Designer</td>
+          <td>Lahore</td>
+        </tr>
+      </tbody>
+    </table>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
